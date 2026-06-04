@@ -7,6 +7,8 @@ interface AnimatedSectionProps {
   className?: string;
   animation?: "fade-up" | "fade-left" | "fade-right" | "scale" | "blur";
   delay?: number;
+  /** Legal / content pages: no hidden-until-scroll (avoids blank screen on mobile) */
+  instant?: boolean;
 }
 
 export function AnimatedSection({
@@ -14,8 +16,13 @@ export function AnimatedSection({
   className,
   animation = "fade-up",
   delay = 0,
+  instant = false,
 }: AnimatedSectionProps) {
-  const { ref, isVisible } = useScrollAnimation({ threshold: 0.1 });
+  const { ref, isVisible } = useScrollAnimation({
+    threshold: instant ? 0 : 0.1,
+    rootMargin: instant ? "0px 0px 40% 0px" : "0px",
+  });
+  const show = instant || isVisible;
 
   const animationClasses = {
     "fade-up": "translate-y-12 opacity-0",
@@ -31,8 +38,8 @@ export function AnimatedSection({
     <div
       ref={ref}
       className={cn(
-        "transition-all duration-700 ease-out",
-        isVisible ? visibleClasses : animationClasses[animation],
+        instant ? "transition-none" : "transition-all duration-700 ease-out",
+        show ? visibleClasses : animationClasses[animation],
         className
       )}
       style={{ transitionDelay: `${delay}ms` }}

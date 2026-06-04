@@ -1,8 +1,6 @@
 import { Link } from "react-router-dom";
 import { Layout } from "@/components/Layout";
 import { AnimatedSection } from "@/components/AnimatedSection";
-import { GlowingOrb } from "@/components/GlowingOrb";
-import { ParticleField } from "@/components/ParticleField";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -30,13 +28,9 @@ const quickNav = [
 const Privacy = () => {
     return (
         <Layout>
-            <section className="py-20 md:py-28 bg-gradient-to-b from-card to-background relative overflow-hidden">
-                <GlowingOrb className="-top-24 -right-24" size="xl" color="primary" />
-                <GlowingOrb className="bottom-0 -left-32" size="lg" color="accent" />
-                <ParticleField count={24} className="opacity-50" />
-
+            <section className="py-12 md:py-20 bg-gradient-to-b from-card to-background relative overflow-hidden">
                 <div className="container px-4 relative z-10">
-                    <AnimatedSection animation="fade-up" className="max-w-4xl mx-auto">
+                    <AnimatedSection instant animation="fade-up" className="max-w-4xl mx-auto">
                         <div className="flex flex-col gap-6">
                             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                                 <Button variant="outline" size="sm" asChild>
@@ -100,8 +94,8 @@ const Privacy = () => {
             <section className="py-12 relative overflow-hidden">
                 <div className="container px-4">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                        <div className="lg:col-span-4 lg:sticky lg:top-24">
-                            <AnimatedSection animation="fade-right">
+                        <div className="order-2 lg:order-1 lg:col-span-4 lg:sticky lg:top-24 hidden md:block">
+                            <AnimatedSection instant animation="fade-right">
                                 <Card className="border-border/50 bg-card/60 backdrop-blur-xl">
                                     <CardContent className="p-6">
                                         <div className="flex items-center justify-between gap-4">
@@ -135,8 +129,8 @@ const Privacy = () => {
                             </AnimatedSection>
                         </div>
 
-                        <div className="lg:col-span-8">
-                            <AnimatedSection animation="fade-up">
+                        <div className="order-1 lg:order-2 lg:col-span-8 min-w-0">
+                            <AnimatedSection instant animation="fade-up">
                                 <Card className="border-border/50 bg-background/40 backdrop-blur-xl">
                                     <CardContent className="p-6 md:p-10 space-y-10">
                                         <section id="information-we-collect" className="scroll-mt-24">
