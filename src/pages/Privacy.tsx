@@ -94,7 +94,7 @@ const Privacy = () => {
             <section className="py-12 relative overflow-hidden">
                 <div className="container px-4">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                        <div className="order-2 lg:order-1 lg:col-span-4 lg:sticky lg:top-24 hidden md:block">
+                        <div className="order-2 lg:order-1 lg:col-span-4 lg:sticky lg:top-24">
                             <AnimatedSection instant animation="fade-right">
                                 <Card className="border-border/50 bg-card/60 backdrop-blur-xl">
                                     <CardContent className="p-6">
