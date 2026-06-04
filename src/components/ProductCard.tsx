@@ -10,9 +10,18 @@ interface ProductCardProps {
   description: string;
   category: "game" | "app";
   featured?: boolean;
+  /** Defaults to Ludo Reverse policy at /privacy */
+  privacyPath?: string;
 }
 
-export function ProductCard({ image, title, description, category, featured }: ProductCardProps) {
+export function ProductCard({
+  image,
+  title,
+  description,
+  category,
+  featured,
+  privacyPath = "/privacy",
+}: ProductCardProps) {
   return (
     <Card className={`group overflow-hidden border-border/50 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 ${featured ? 'md:col-span-2' : ''}`}>
       <div className="relative overflow-hidden">
@@ -40,7 +49,7 @@ export function ProductCard({ image, title, description, category, featured }: P
         <h3 className="text-xl font-semibold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">{title}</h3>
         <p className="text-muted-foreground text-sm mb-4 line-clamp-2">{description}</p>
         <Button variant="ghost" className="p-0 h-auto text-primary hover:text-primary/80 group/btn overflow-hidden" asChild>
-          <Link to="/privacy" aria-label={`Privacy policy for ${title}`}>
+          <Link to={privacyPath} aria-label={`Privacy policy for ${title}`}>
             <span className="relative">
               Privacy Policy
               <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary scale-x-0 group-hover/btn:scale-x-100 transition-transform duration-300 origin-left" />

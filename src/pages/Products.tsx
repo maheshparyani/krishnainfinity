@@ -10,6 +10,7 @@ import { ParticleField } from "@/components/ParticleField";
 import { Sparkles, Rocket } from "lucide-react";
 
 import reverseludo from "@/assets/reverseludo.png";
+import mixifyMusic from "@/assets/mixify-music.png";
 
 const products = [
   {
@@ -17,6 +18,15 @@ const products = [
     title: "Reverse Ludo",
     description: "Reverse Ludo is a unique and innovative version of the classic Ludo game, where players must reverse their way to win.",
     category: "game" as const,
+    privacyPath: "/privacy",
+  },
+  {
+    image: mixifyMusic,
+    title: "Mixify Music",
+    description:
+      "Mixify Music is an audio creation and editing platform to record, mix, enhance, and manage your audio — with optional rewards and engagement features.",
+    category: "app" as const,
+    privacyPath: "/privacy/mixify",
   },
 ];
 
@@ -112,7 +122,7 @@ const Products = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto">
             {[
-              { name: "InfinityMix", date: "Coming soon" },
+              { name: "More apps", date: "Coming soon" },
             ].map((project, index) => (
               <AnimatedSection key={project.name} animation="scale" delay={index * 150}>
                 <div className="p-6 rounded-2xl border border-dashed border-border hover:border-primary/50 transition-all duration-500 group hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-2 bg-background/50 backdrop-blur-sm">

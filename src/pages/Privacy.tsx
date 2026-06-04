@@ -83,6 +83,12 @@ const Privacy = () => {
                                         <p className="text-sm text-muted-foreground mt-6">
                                             If you do not agree with this Privacy Policy, please do not use the App.
                                         </p>
+                                        <p className="text-sm text-muted-foreground mt-2">
+                                            Looking for Mixify Music?{" "}
+                                            <Link to="/privacy/mixify" className="text-primary underline font-medium">
+                                                Mixify Music Privacy Policy
+                                            </Link>
+                                        </p>
                                     </div>
                                 </div>
                             </div>

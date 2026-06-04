@@ -16,7 +16,8 @@ const footerLinks = {
   support: [
     { name: "Help Center", path: "/help" },
     { name: "Contact", path: "/contact" },
-    { name: "Privacy Policy", path: "/privacy" },
+    { name: "Ludo Reverse Privacy", path: "/privacy" },
+    { name: "Mixify Music Privacy", path: "/privacy/mixify" },
   ],
 };
 
