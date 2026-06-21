@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Layout } from "@/components/Layout";
+import { NonCopyableContent } from "@/components/NonCopyableContent";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -132,6 +133,7 @@ const Privacy = () => {
                         <div className="order-1 lg:order-2 lg:col-span-8 min-w-0">
                             <AnimatedSection instant animation="fade-up">
                                 <Card className="border-border/50 bg-background/40 backdrop-blur-xl">
+                                    <NonCopyableContent>
                                     <CardContent className="p-6 md:p-10 space-y-10">
                                         <section id="information-we-collect" className="scroll-mt-24">
                                             <h2 className="text-2xl font-bold text-foreground">1. Information We Collect</h2>
@@ -220,6 +222,12 @@ const Privacy = () => {
                                                     </div>
                                                 </div>
                                             </div>
+                                            <p className="text-muted-foreground mt-5">
+                                                Examples of service providers may include Google AdMob, Google Firebase,
+                                                Google Analytics, Google Cloud Platform, Apple App Store services, Google
+                                                Play services, RevenueCat, Supabase, or other infrastructure providers as
+                                                required for operation of the platform.
+                                            </p>
                                         </section>
 
                                         <section id="advertising" className="scroll-mt-24">
@@ -267,6 +275,18 @@ const Privacy = () => {
                                                     <div className="font-semibold text-foreground">Delete Account</div>
                                                     <div>
                                                         If your version of the App supports account deletion, you may request it directly in the App. Otherwise, contact us and we will assist you.
+                                                    </div>
+                                                    <div className="mt-3">
+                                                        Users may request deletion of their account and associated personal
+                                                        information by contacting us at{" "}
+                                                        <a
+                                                            href="mailto:krishnainfinity27@gmail.com"
+                                                            className="text-primary underline font-medium"
+                                                        >
+                                                            krishnainfinity27@gmail.com
+                                                        </a>
+                                                        . Certain information may be retained where required by law, fraud
+                                                        prevention, security, or legitimate business purposes.
                                                     </div>
                                                 </div>
                                                 <div>
@@ -370,6 +390,7 @@ const Privacy = () => {
                                             </div>
                                         </section>
                                     </CardContent>
+                                    </NonCopyableContent>
                                 </Card>
                             </AnimatedSection>
                         </div>

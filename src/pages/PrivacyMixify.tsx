@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Layout } from "@/components/Layout";
+import { NonCopyableContent } from "@/components/NonCopyableContent";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -26,6 +27,7 @@ const quickNav = [
   { id: "children-privacy", label: "Children's Privacy" },
   { id: "account-moderation", label: "Account & Moderation" },
   { id: "changes-to-policy", label: "Changes to This Policy" },
+  { id: "data-deletion", label: "Data Deletion Requests" },
   { id: "contact-us", label: "Contact Us" },
 ];
 
@@ -166,6 +168,7 @@ const PrivacyMixify = () => {
             <div className="order-1 lg:order-2 lg:col-span-8 min-w-0">
               <AnimatedSection instant animation="fade-up">
                 <Card className="border-border/50 bg-background/40 backdrop-blur-xl">
+                  <NonCopyableContent>
                   <CardContent className="p-6 md:p-10 space-y-10">
                     <PolicySection id="information-we-collect" title="1. Information We Collect">
                       <p>
@@ -435,6 +438,12 @@ const PrivacyMixify = () => {
                         ]}
                       />
                       <p>
+                        Examples of service providers may include Google AdMob, Google Firebase,
+                        Google Analytics, Google Cloud Platform, Apple App Store services, Google
+                        Play services, RevenueCat, Supabase, or other infrastructure providers as
+                        required for operation of the platform.
+                      </p>
+                      <p>
                         These providers may process information in accordance with their own
                         privacy policies and applicable laws.
                       </p>
@@ -478,7 +487,22 @@ const PrivacyMixify = () => {
                       </p>
                     </PolicySection>
 
-                    <PolicySection id="contact-us" title="16. Contact Us">
+                    <PolicySection id="data-deletion" title="16. Data Deletion Requests">
+                      <p>
+                        Users may request deletion of their account and associated personal
+                        information by contacting us at{" "}
+                        <a
+                          href={`mailto:${SUPPORT_EMAIL}`}
+                          className="text-primary underline font-medium"
+                        >
+                          {SUPPORT_EMAIL}
+                        </a>
+                        . Certain information may be retained where required by law, fraud
+                        prevention, security, or legitimate business purposes.
+                      </p>
+                    </PolicySection>
+
+                    <PolicySection id="contact-us" title="17. Contact Us">
                       <p>
                         If you have questions regarding this Privacy Policy, copyright concerns,
                         support requests, or privacy-related inquiries, please contact:
@@ -506,6 +530,7 @@ const PrivacyMixify = () => {
                       <p className="text-foreground font-medium">Thank you for using Mixify Music.</p>
                     </PolicySection>
                   </CardContent>
+                  </NonCopyableContent>
                 </Card>
               </AnimatedSection>
             </div>

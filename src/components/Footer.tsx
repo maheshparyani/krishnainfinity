@@ -93,7 +93,7 @@ export function Footer() {
 
         <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2025 Krishnainfinity. All rights reserved.
+            © 2026 Krishnainfinity. All rights reserved.
           </p>
           <div className="flex gap-6">
             {["Terms of Service", "Privacy Policy"].map((text, index) => (
