@@ -28,6 +28,7 @@ const quickNav = [
   { id: "account-moderation", label: "Account & Moderation" },
   { id: "changes-to-policy", label: "Changes to This Policy" },
   { id: "data-deletion", label: "Data Deletion Requests" },
+  { id: "link-based-audio-import", label: "Link-Based Audio Import" },
   { id: "contact-us", label: "Contact Us" },
 ];
 
@@ -108,7 +109,7 @@ const PrivacyMixify = () => {
                       </div>
                       <div className="rounded-2xl bg-card/60 border border-border/50 p-4">
                         <div className="text-xs text-muted-foreground">Last updated</div>
-                        <div className="font-semibold text-foreground mt-1">09-06-2026</div>
+                        <div className="font-semibold text-foreground mt-1">30-08-2026</div>
                       </div>
                     </div>
                     <p className="text-sm text-muted-foreground mt-6">
@@ -502,7 +503,46 @@ const PrivacyMixify = () => {
                       </p>
                     </PolicySection>
 
-                    <PolicySection id="contact-us" title="17. Contact Us">
+                    <PolicySection id="link-based-audio-import" title="17. Link-Based Audio Import">
+                      <p>
+                        MIXIFY allows users to submit supported links to import eligible content
+                        for use in the remix workflow.
+                      </p>
+                      <div>
+                        <div className="font-semibold text-foreground">User Responsibility</div>
+                        <p>
+                          You are responsible for ensuring that you have the necessary rights,
+                          permission, or licence to access and use any content submitted through
+                          MIXIFY. You must not use the feature to infringe copyright, privacy, or
+                          other rights, or for unlawful purposes. MIXIFY does not grant rights to
+                          third-party content.
+                        </p>
+                      </div>
+                      <div>
+                        <div className="font-semibold text-foreground">Link Processing</div>
+                        <p>
+                          Submitted links may be processed by MIXIFY and its service providers as
+                          necessary to provide this feature. Processing may occur in countries
+                          other than your own, where different privacy laws may apply.
+                        </p>
+                      </div>
+                      <div>
+                        <div className="font-semibold text-foreground">Technical Information</div>
+                        <p>
+                          We may process your IP address and limited technical information
+                          necessary to operate, secure, and prevent misuse of the link-import
+                          service. An approximate location may be inferred from your IP address;
+                          precise GPS location is not required for this feature.
+                        </p>
+                      </div>
+                      <p>
+                        MIXIFY may reject or stop processing unsupported, unavailable, abusive, or
+                        potentially unlawful links. We do not guarantee that every submitted link
+                        will be successfully processed.
+                      </p>
+                    </PolicySection>
+
+                    <PolicySection id="contact-us" title="18. Contact Us">
                       <p>
                         If you have questions regarding this Privacy Policy, copyright concerns,
                         support requests, or privacy-related inquiries, please contact:
