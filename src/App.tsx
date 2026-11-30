@@ -9,6 +9,7 @@ import Products from "./pages/Products";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
 import PrivacyMixify from "./pages/PrivacyMixify";
+import PrivacyPlayInfinity from "./pages/PrivacyPlayInfinity";
 import Terms from "./pages/Terms";
 import NotFound from "./pages/NotFound";
 
@@ -27,6 +28,7 @@ const App = () => (
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/privacy/mixify" element={<PrivacyMixify />} />
+          <Route path="/privacy/play-infinity" element={<PrivacyPlayInfinity />} />
           <Route path="/terms" element={<Terms />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
