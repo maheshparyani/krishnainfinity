@@ -237,7 +237,7 @@ const sections = [
   {
     "title": "22. Your Acknowledgment",
     "blocks": [
-      "By using PLAY INFINITY, you acknowledge that you have had an opportunity to review this Privacy Policy and understand how information may be processed in connection with the Platform.\nIf you do not agree with this Privacy Policy, please discontinue use of PLAY INFINITY.\nLast Updated: [DD Month YYYY]"
+      "By using PLAY INFINITY, you acknowledge that you have had an opportunity to review this Privacy Policy and understand how information may be processed in connection with the Platform.\nIf you do not agree with this Privacy Policy, please discontinue use of PLAY INFINITY.\nLast Updated: 11-30-2026"
     ]
   }
 ];
@@ -270,9 +270,8 @@ export default function PrivacyPlayInfinity() {
             <div className="rounded-3xl border border-border/50 bg-background/40 p-6 md:p-10 shadow-2xl shadow-primary/10">
               <Shield className="h-8 w-8 text-primary mb-4" />
               <h1 className="text-3xl md:text-4xl font-bold text-foreground">Privacy Policy - PLAY INFINITY</h1>
-              <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-6">
-                <div className="rounded-2xl bg-card/60 border border-border/50 p-4"><dt className="text-xs text-muted-foreground">Effective Date</dt><dd className="font-semibold mt-1">[DD Month YYYY]</dd></div>
-                <div className="rounded-2xl bg-card/60 border border-border/50 p-4"><dt className="text-xs text-muted-foreground">Last Updated</dt><dd className="font-semibold mt-1">[DD Month YYYY]</dd></div>
+              <dl className="grid grid-cols-1 gap-3 my-6">
+                <div className="rounded-2xl bg-card/60 border border-border/50 p-4"><dt className="text-xs text-muted-foreground">Last Updated</dt><dd className="font-semibold mt-1">11-30-2026</dd></div>
               </dl>
               <div className="space-y-3 text-muted-foreground">{introduction.map((text, index) => <PolicyBlock key={index} text={text} />)}</div>
             </div>

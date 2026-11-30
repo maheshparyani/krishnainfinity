@@ -11,6 +11,7 @@ import { Sparkles, Rocket } from "lucide-react";
 
 import reverseludo from "@/assets/reverseludo.png";
 import mixifyMusic from "@/assets/mixify-music.png";
+import playInfinity from "@/assets/game-adventure.jpg";
 
 const products = [
   {
@@ -27,6 +28,14 @@ const products = [
       "Mixify Music is an audio creation and editing platform to record, mix, enhance, and manage your audio — with optional rewards and engagement features.",
     category: "app" as const,
     privacyPath: "/privacy/mixify",
+  },
+  {
+    image: playInfinity,
+    title: "PLAY INFINITY",
+    description: "Explore multiple games, compete in tournaments, and climb the leaderboards with PLAY INFINITY.",
+    category: "game" as const,
+    privacyPath: "/privacy/play-infinity",
+    linkEntireCard: true,
   },
 ];
 

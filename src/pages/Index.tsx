@@ -14,6 +14,7 @@ import { ArrowRight, Users, Download, Trophy, Zap, Sparkles, Star } from "lucide
 import heroBg from "@/assets/hero-bg.jpg";
 import reverseludo from "@/assets/reverseludo.png";
 import appProductivity from "@/assets/app-productivity.jpg";
+import playInfinity from "@/assets/game-adventure.jpg";
 
 const stats = [
   { icon: Users, value: "100+", label: "Active Users" },
@@ -33,6 +34,14 @@ const featuredProducts = [
     title: "InfinityMix",
     description: "Coming soon — InfinityMix will let you mix and match audio tracks to create your own custom mix.",
     category: "app" as const,
+  },
+  {
+    image: playInfinity,
+    title: "PLAY INFINITY",
+    description: "Explore multiple games, compete in tournaments, and climb the leaderboards with PLAY INFINITY.",
+    category: "game" as const,
+    privacyPath: "/privacy/play-infinity",
+    linkEntireCard: true,
   },
 ];
 
