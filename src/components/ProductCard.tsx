@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 
 interface ProductCardProps {
   image: string;
+  imageFit?: "cover" | "contain";
   title: string;
   description: string;
   category: "game" | "app";
@@ -17,6 +18,7 @@ interface ProductCardProps {
 
 export function ProductCard({
   image,
+  imageFit = "cover",
   title,
   description,
   category,
@@ -30,7 +32,7 @@ export function ProductCard({
         <img
           src={image}
           alt={title}
-          className={`w-full object-cover transition-all duration-700 group-hover:scale-110 group-hover:rotate-1 ${featured ? 'h-64' : 'h-48'}`}
+          className={`w-full ${imageFit === "contain" ? "object-contain bg-[#02020c]" : "object-cover"} transition-all duration-700 ${imageFit === "cover" ? "group-hover:scale-110 group-hover:rotate-1" : ""} ${featured ? 'h-64' : 'h-48'}`}
         />
         {/* Overlay on hover */}
         <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
