@@ -11,7 +11,7 @@ import { Sparkles, Rocket } from "lucide-react";
 
 import reverseludo from "@/assets/reverseludo.png";
 import mixifyMusic from "@/assets/mixify-music.png";
-import playInfinity from "@/assets/game-adventure.jpg";
+import playInfinity from "@/assets/play-infinity.jpeg";
 
 const products = [
   {
@@ -31,6 +31,7 @@ const products = [
   },
   {
     image: playInfinity,
+    imageFit: "contain" as const,
     title: "PLAY INFINITY",
     description: "Explore multiple games, compete in tournaments, and climb the leaderboards with PLAY INFINITY.",
     category: "game" as const,

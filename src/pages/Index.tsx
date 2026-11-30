@@ -14,7 +14,7 @@ import { ArrowRight, Users, Download, Trophy, Zap, Sparkles, Star } from "lucide
 import heroBg from "@/assets/hero-bg.jpg";
 import reverseludo from "@/assets/reverseludo.png";
 import appProductivity from "@/assets/app-productivity.jpg";
-import playInfinity from "@/assets/game-adventure.jpg";
+import playInfinity from "@/assets/play-infinity.jpeg";
 
 const stats = [
   { icon: Users, value: "100+", label: "Active Users" },
@@ -37,6 +37,7 @@ const featuredProducts = [
   },
   {
     image: playInfinity,
+    imageFit: "contain" as const,
     title: "PLAY INFINITY",
     description: "Explore multiple games, compete in tournaments, and climb the leaderboards with PLAY INFINITY.",
     category: "game" as const,
