@@ -18,6 +18,7 @@ const footerLinks = {
     { name: "Contact", path: "/contact" },
     { name: "Ludo Reverse Privacy", path: "/privacy" },
     { name: "Mixify Music Privacy", path: "/privacy/mixify" },
+    { name: "PLAY INFINITY Privacy", path: "/privacy/play-infinity" },
   ],
 };
 
