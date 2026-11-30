@@ -11,7 +11,6 @@ const introduction = [
   "By accessing or using PLAY INFINITY, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with the practices described in this Privacy Policy, please do not use the Platform.",
   "This Privacy Policy should be read together with our Terms & Conditions, Tournament Rules, and any other rules or notices displayed within the Platform."
 ];
-
 const sections = [
   {
     "title": "1. About PLAY INFINITY",
