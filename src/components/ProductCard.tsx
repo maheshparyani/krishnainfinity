@@ -12,6 +12,7 @@ interface ProductCardProps {
   featured?: boolean;
   /** Defaults to Ludo Reverse policy at /privacy */
   privacyPath?: string;
+  linkEntireCard?: boolean;
 }
 
 export function ProductCard({
@@ -21,8 +22,9 @@ export function ProductCard({
   category,
   featured,
   privacyPath = "/privacy",
+  linkEntireCard = false,
 }: ProductCardProps) {
-  return (
+  const card = (
     <Card className={`group overflow-hidden border-border/50 hover:border-primary/50 transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 ${featured ? 'md:col-span-2' : ''}`}>
       <div className="relative overflow-hidden">
         <img
@@ -48,6 +50,12 @@ export function ProductCard({
       <CardContent className="p-6 relative">
         <h3 className="text-xl font-semibold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">{title}</h3>
         <p className="text-muted-foreground text-sm mb-4 line-clamp-2">{description}</p>
+        {linkEntireCard ? (
+          <span className="inline-flex items-center text-sm font-medium text-primary">
+            Privacy Policy
+            <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+          </span>
+        ) : (
         <Button variant="ghost" className="p-0 h-auto text-primary hover:text-primary/80 group/btn overflow-hidden" asChild>
           <Link to={privacyPath} aria-label={`Privacy policy for ${title}`}>
             <span className="relative">
@@ -57,7 +65,13 @@ export function ProductCard({
             <ArrowRight className="ml-2 w-4 h-4 transition-all duration-300 group-hover/btn:translate-x-1 group-hover/btn:scale-110" />
           </Link>
         </Button>
+        )}
       </CardContent>
     </Card>
   );
+  return linkEntireCard ? (
+    <Link to={privacyPath} aria-label={`Privacy policy for ${title}`} className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+      {card}
+    </Link>
+  ) : card;
 }
